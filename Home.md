@@ -12,7 +12,7 @@ Sauc
 
 # Sections Index
 1. [General analysis](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/General-Analysis)
-2. Design
-3. UI
-4. Audio
-5. Art
+2. [Design](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/Design)
+3. [UI](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/UI)
+4. [Audio](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/Audio)
+5. [Art](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/Art)
