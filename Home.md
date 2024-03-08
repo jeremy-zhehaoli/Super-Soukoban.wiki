@@ -8,7 +8,7 @@ The goal is to solve each level's puzzle by strategically maneuvering crates wit
 # Team Members
 Zhehao Li
 
-Sauc
+Saüc Pellejero
 
 # Sections Index
 1. [General analysis](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/General-Analysis)
