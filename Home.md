@@ -11,7 +11,7 @@ Zhehao Li
 Sauc
 
 # Sections Index
-1. General Analysis
+1. [General analysis](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/General-Analysis)
 2. Design
 3. UI
 4. Audio
