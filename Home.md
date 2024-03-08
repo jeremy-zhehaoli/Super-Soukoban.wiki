@@ -6,9 +6,9 @@ The goal is to solve each level's puzzle by strategically maneuvering crates wit
 ![super](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/assets/137325879/cf7b8e29-6a2d-443d-a8be-65c0eb01b915)
 
 # Team Members
-Zhehao Li
+[Zhehao Li](https://github.com/jeremy-zhehaoli)
 
-Saüc Pellejero
+[Saüc Pellejero](https://github.com/ZReiNa)
 
 # Sections Index
 1. [General analysis](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/wiki/General-Analysis)
