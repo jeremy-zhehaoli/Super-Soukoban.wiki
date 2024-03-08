@@ -11,6 +11,8 @@ This genre originated from the video game created by Alexey Pajitnov in 1984, [T
 
 ![jaquette-super-soukoban-nes-cover-avant-g-ezgif com-webp-to-jpg-converter](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/assets/137325879/4c0c83ce-e4c9-43b2-b909-da3d4c6668d5)
 # Similar games
+Push Push Penguin is a puzzle video game for the Game Boy Advance (GBA). Players control a penguin character who must navigate through icy mazes, pushing blocks onto designated spots to clear each level. With colorful graphics and challenging puzzles, the game offers addictive gameplay for fans of block-pushing puzzle games.
+![maxresdefault (1)](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ddb1b004-4d42-4dd1-909a-749477145926)
 
 # Market positioning
 
