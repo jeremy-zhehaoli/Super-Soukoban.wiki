@@ -6,11 +6,9 @@
 ![ini](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/b3189962-27a2-42aa-887f-26bc9bbf3686)
 
 _initial page of Super Soukoban_
-
 ![lvl](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/bf9a3893-5471-4f5e-aff3-e5be465b0924)
 
 _page of level of Super Soukoban_
-
 ![stage1](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/56dae54e-3d60-4350-b99b-941689c4ffa6)
 
 # HUD analysis
