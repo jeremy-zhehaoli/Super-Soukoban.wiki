@@ -43,3 +43,5 @@ https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/106079e8-a582
 
 
 2. FX
+
+[Home](https://github.com/jeremy-zhehaoli/Super-Soukoban/wiki)
