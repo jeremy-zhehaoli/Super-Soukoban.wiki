@@ -15,7 +15,19 @@ Push Push Penguin is a puzzle video game for the Game Boy Advance (GBA). Players
 ![maxresdefault (1)](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ddb1b004-4d42-4dd1-909a-749477145926)
 
 # Market positioning
+The market positioning of "Super Soukoban" would likely be as a classic and challenging puzzle game for fans of the genre, particularly those who enjoy block-pushing puzzles. Its position could be as follows:
 
+1. **Nostalgic Appeal**: Positioned as a nostalgic title for fans who grew up playing the Soukoban series or similar block-pushing puzzle games.
+
+2. **Challenging Gameplay**: Emphasizing its challenging gameplay mechanics and increasingly difficult puzzles, appealing to players who enjoy a mental challenge.
+
+3. **Strategic Thinking**: Highlighting the need for strategic thinking and problem-solving skills, attracting players who enjoy games that require planning and foresight.
+
+4. **Simple Controls, Complex Puzzles**: Positioned as a game with simple controls but complex and rewarding puzzle-solving experiences, appealing to players of all skill levels.
+
+5. **Classic Appeal**: Positioned as a classic title that has stood the test of time, appealing to both longtime fans of the series and new players looking for a retro gaming experience.
+
+Overall, "Super Soukoban" could be positioned as a timeless and challenging puzzle game that offers engaging gameplay and appeals to a wide range of players who enjoy brain-teasing challenges.
 # Technical profile
 
 # History of the game
