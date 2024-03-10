@@ -62,3 +62,6 @@ All the music files can be found [here](https://github.com/jeremy-zhehaoli/Super
 
 ## FX
 
+The game only has one sound effect, which is used when selecting options on the various menus.
+
+The file can be found here
