@@ -37,3 +37,21 @@ _Main Character's Pushing Left_
 _Main Character's Pushing Right_
 
 ![SpriteSheetRight](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/43c1152d-b341-440e-b840-fe9156ad9a75)
+
+## Level Art
+
+Super Soukoban shares the same art throughout every level, using the same tile set. The style transmits the factory setting the game takes place on.
+
+_Super Soukoban's First Stage_
+
+![art](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/f0599082-c73e-4757-bfcc-aa3c17b47ac7)
+
+### Tile Set
+
+![wall tile](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/80e4dfb9-7c4e-4be3-87ec-1aece9a91b61)
+![bloc tile](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/584db262-2ec8-499a-8e1f-6076411ebe1d)
+![floor](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/12cfb2f7-4b08-4b98-9054-231db2acff29)
+![final spot](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/449bd6db-8e6f-40df-bac2-f66562d425bb)
+![Box](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/69c8350f-7eb5-42d3-85b2-ba71e08ba318)
+![box no spot](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/8cfbda7c-060d-4dda-aa71-8df223ce09d4)
+![floor outside](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/555efb4e-2887-4355-a807-c9647a9c4f05)
