@@ -7,6 +7,23 @@
 The background storyline of Super Soukoban typically revolves around the protagonist, often a warehouse worker or a character with a similar occupation, who finds themselves trapped in a series of warehouses or storage facilities filled with crates. As they progress through each level, they encounter increasingly complex puzzles and obstacles, such as locked doors, conveyor belts, and limited space, which require strategic thinking and problem-solving skills to overcome.
 ![warehousem](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/bba96a22-f8cd-4c79-9239-7a76527afcb7)
 ## Analysis of each level
+### Level1
+![lvl1](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/5f12592f-0c72-49a0-86b0-f6984721dcce)
+### Level2
+![lvl2](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/986eaf43-adb0-4662-b028-bca44b0d78ca)
+### Level3
+![lvl3](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/5df6e70f-f801-4b66-a1ba-7091674d7031)
+### Level4
+![lvl4](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ed2d1488-166c-478f-b1a1-28b5ed6c0d50)
+### Level5
+![lvl5](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/b95cae32-fbe4-4c83-a196-793d57206396)
+### Level6
+![lvl6](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/020ed062-17f4-44b7-adb7-74eb76cf020a)
+### Level7
+![lvl7](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/2fc1ac10-4086-48df-99a4-12d1abdc372d)
+### Level8
+![lvl8](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/48970e61-7b8e-4236-8fec-8fe846d22fa5)
+
 
 ## Gameplay
 1. **Player Character:**
