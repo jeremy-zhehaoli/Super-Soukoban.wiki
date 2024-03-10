@@ -3,7 +3,7 @@
 2. Sprites
 3. Level art
 ## Mood Analysis
-Super Soukoban's uses a simplistic art style to create an atmosphere of relaxation and offer the player a calmed environment in order to complete the various puzzles. The use of earthly tones for the pallet further enhances the calming mood the game is trying to express.
+Super Soukoban's uses a simplistic art style to create an atmosphere of relaxation and offer the player a calmed environment in order to complete the various puzzles. The simplistic aesthetic further enhances the clarity of the levels, going for a style of functionality and coherence. The use of earthy tones for the game also helps emphasize the stress-free experience of the game, colors that differ a lot from the ones used on the game's cover and the main menu, which use brighter colors in order to sell the game to younger audiences. The environment of the game offers a more realistic setting, putting the player in the place of an average worker. 
 
 _Super Soukoban's Japanese Game Cover_
 
