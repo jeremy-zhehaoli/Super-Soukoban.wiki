@@ -2,7 +2,7 @@
 1. Workflow of menus
 2. HUD analysis
 3. Sprite sheet of all the UI elements
-# Workflow of menus
+## Workflow of menus
 ![ini](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/b3189962-27a2-42aa-887f-26bc9bbf3686)
 
 _initial page of Super Soukoban_
@@ -11,7 +11,7 @@ _initial page of Super Soukoban_
 _page of level of Super Soukoban_
 ![stage1](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/56dae54e-3d60-4350-b99b-941689c4ffa6)
 
-# HUD analysis
+## HUD analysis
 In Super Soukoban, the Heads-Up Display (HUD) typically provides essential information to the player during gameplay, aiding them in solving puzzles efficiently. Here's an analysis of each area of the in-game UI:
 
 1. **Level Information:**
