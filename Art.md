@@ -16,6 +16,8 @@ _Super Soukoban's North America Game Cover_
 
 ## Sprites
 
+The following are all the character sprites in the Super Soukoban game. As it can be seen, when the player pushes a box this becomes part of the player until stopped, at which point the box becomes part of the background once again. 
+
 _Main Character_
 
 ![SpriteSheet](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/592f19d4-0733-446c-8898-16d9a7e5aa85)
