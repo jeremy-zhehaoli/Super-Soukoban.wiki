@@ -5,6 +5,14 @@
 ## Mood Analysis
 Super Soukoban's uses a simplistic art style to create an atmosphere of relaxation and offer the player a calmed environment in order to complete the various puzzles. The use of earthly tones for the pallet further enhances the calming mood the game is trying to express.
 
+_Super Soukoban's Japanese Game Cover_
+
+![Super_Soukoban_Japanese_Cover](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/97fda6de-d6fc-4799-a351-cb6dc53743a4)
+
+_Super Soukoban's North America Game Cover_
+
+![281aec73-242f-4f75-a21d-25ef2f86ee0a](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/160216077/2d9f1dc1-9aeb-40d9-88c6-a847331ad9a5)
+
 
 ## Sprites
 
