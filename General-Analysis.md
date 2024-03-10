@@ -66,5 +66,3 @@ The game uses the SNES structured in:
 4. **History of Versions**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) is part of the larger Soukoban series, which originated with the original "Sokoban" game released in 1982 for Japanese home computers. The series has seen numerous iterations and versions on various platforms over the years, including personal computers, consoles, and mobile devices.
 
 5. **Gameplay**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) follows the traditional block-pushing puzzle mechanics of the Soukoban series, where players navigate a character through a maze to push crates onto designated goal tiles. The game features colorful graphics and challenging puzzles, offering players a variety of levels to solve.
-
-6. **Reception**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) received generally positive reviews from players and critics alike for its addictive gameplay and challenging puzzles. It remains a beloved title among fans of the puzzle genre.
