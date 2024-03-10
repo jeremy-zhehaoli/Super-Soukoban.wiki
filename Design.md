@@ -88,8 +88,11 @@ difficulty: easy
 ![lvl8](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/48970e61-7b8e-4236-8fec-8fe846d22fa5)
 
 6 boxes
+
 6 checkpoints
+
 160 steps limit
+
 difficulty: easy to moderate
 
 ## Gameplay
