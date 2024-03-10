@@ -50,3 +50,5 @@ In Super Soukoban, the Heads-Up Display (HUD) typically provides essential infor
    - This box displays text-based information to the player, providing instructions, hints, or feedback.
 
 Overall, the HUD elements in Super Soukoban are designed to provide players with pertinent information and tools to navigate through the game's puzzles effectively while maintaining engagement and challenge.
+## Sprite sheet of all the UI elements
+Check [here](https://github.com/jeremy-zhehaoli/Super-Soukoban/tree/main/UI)
