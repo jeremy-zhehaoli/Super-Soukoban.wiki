@@ -29,6 +29,32 @@ The market positioning of "Super Soukoban" would likely be as a classic and chal
 
 Overall, "Super Soukoban" could be positioned as a timeless and challenging puzzle game that offers engaging gameplay and appeals to a wide range of players who enjoy brain-teasing challenges.
 ## Technical profile
+The game uses the SNES structured in:
+### CPU
+
+- **Processor:** Ricoh 5A22 (based on a 16-bit 65C816 core)
+- **Clock Speed:** 3.58 MHz
+
+### Memory
+
+- **Main RAM:** 128 kB
+- **Video RAM:** 64 kB
+- **Audio RAM:** 64 kB
+
+### Graphics
+
+- **Resolution:** 256x224 pixels (NTSC), 256x239 pixels (PAL)
+- **Colors:** 32768 (15-bit color depth)
+- **Sprites:** Up to 128 sprites on screen, 32 per scanline
+- **Effects:** Mode 7 for affine transformations and rotation
+
+### Audio
+
+- **Sound Processor:** Sony SPC700, Sony DSP
+- **Channels:** 8
+- **Audio RAM:** 64 KB
+- **Sample Rate:** 32 kHz 16-bit stereo
+![Super-Nintendo-1Chip-Motherboard-Top-Flat](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/af0bfdb1-4adc-4364-83d0-7117ff7a9394)
 
 ## History of the game
 1. **Original Creators**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) is part of the Soukoban series, which was created by Hiroyuki Imabayashi. Thinking Rabbit, a Japanese video game development studio founded by Imabayashi, developed the game.
