@@ -68,5 +68,3 @@ The game uses the SNES structured in:
 5. **Gameplay**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) follows the traditional block-pushing puzzle mechanics of the Soukoban series, where players navigate a character through a maze to push crates onto designated goal tiles. The game features colorful graphics and challenging puzzles, offering players a variety of levels to solve.
 
 6. **Reception**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) received generally positive reviews from players and critics alike for its addictive gameplay and challenging puzzles. It remains a beloved title among fans of the puzzle genre.
-
-Overall, [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) holds a significant place in the history of puzzle video games, contributing to the popularity of the Soukoban series and showcasing the enduring appeal of block-pushing puzzles on the SNES platform.
