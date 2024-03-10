@@ -3,12 +3,12 @@
 2. Analysis of each level
 3. Gameplay
 4. Controls
-# Narrative structure
+## Narrative structure
 The background storyline of Super Soukoban typically revolves around the protagonist, often a warehouse worker or a character with a similar occupation, who finds themselves trapped in a series of warehouses or storage facilities filled with crates. As they progress through each level, they encounter increasingly complex puzzles and obstacles, such as locked doors, conveyor belts, and limited space, which require strategic thinking and problem-solving skills to overcome.
 ![warehousem](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/bba96a22-f8cd-4c79-9239-7a76527afcb7)
-# Analysis of each level
+## Analysis of each level
 
-# Gameplay
+## Gameplay
 1. **Player Character:**
    - The player controls a character who can move in four directions: up, down, left, and right.
    - The character interacts with crates by pushing them, but cannot pull them.
@@ -38,7 +38,7 @@ The background storyline of Super Soukoban typically revolves around the protago
 6. **Scoring/Health Objects:**
    - The player shouldn't walk more steps than the limit.
    - The fewer steps the player uses, the higher score the player gets.
-# Controls
+## Controls
 1. **Keyboard Controls:**
    - Arrow keys: The primary method for moving the player character in four directions (up, down, left, right).
    - Spacebar or Enter key: Used to confirm actions, such as pushing a crate or interacting with objects like doors or switches.
