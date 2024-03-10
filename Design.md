@@ -9,21 +9,88 @@ The background storyline of Super Soukoban typically revolves around the protago
 ## Analysis of each level
 ### Level1
 ![lvl1](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/5f12592f-0c72-49a0-86b0-f6984721dcce)
+
+3 boxes
+
+3 checkpoints
+
+90 steps limit
+
+difficulty: easy
+
 ### Level2
 ![lvl2](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/986eaf43-adb0-4662-b028-bca44b0d78ca)
+
+3 boxes
+
+3 checkpoints
+
+120 steps limit
+
+difficulty: easy
+
 ### Level3
 ![lvl3](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/5df6e70f-f801-4b66-a1ba-7091674d7031)
+
+5 boxes
+
+5 checkpoints
+
+50 steps limit
+
+difficulty: easy
+
 ### Level4
 ![lvl4](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ed2d1488-166c-478f-b1a1-28b5ed6c0d50)
+
+4 boxes
+
+4 checkpoints
+
+140 steps limit
+
+difficulty: easy
+
 ### Level5
 ![lvl5](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/b95cae32-fbe4-4c83-a196-793d57206396)
+
+3 boxes
+
+3 checkpoints
+
+65 steps limit
+
+difficulty: easy
+
 ### Level6
 ![lvl6](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/020ed062-17f4-44b7-adb7-74eb76cf020a)
+
+5 boxes
+
+5 checkpoints
+
+60 steps limit
+
+difficulty: easy
+
 ### Level7
 ![lvl7](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/2fc1ac10-4086-48df-99a4-12d1abdc372d)
+
+5 boxes
+
+5 checkpoints
+
+80 steps limit
+
+difficulty: easy
+
 ### Level8
 ![lvl8](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/48970e61-7b8e-4236-8fec-8fe846d22fa5)
 
+6 boxes
+6 checkpoints
+160 steps limit
+difficulty: easy to moderate
 
 ## Gameplay
 1. **Player Character:**
