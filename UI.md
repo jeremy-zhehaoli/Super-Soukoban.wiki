@@ -11,6 +11,13 @@ _initial page of Super Soukoban_
 _page of level of Super Soukoban_
 ![stage1](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/56dae54e-3d60-4350-b99b-941689c4ffa6)
 
+_ingame UI_
+![success](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/5c180903-2afd-4cf2-bf17-6b8b6f673635)
+
+_success page_
+![fail](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ac59db84-8f65-4acd-bae8-6c4539762627)
+
+_fail page_
 ## HUD analysis
 In Super Soukoban, the Heads-Up Display (HUD) typically provides essential information to the player during gameplay, aiding them in solving puzzles efficiently. Here's an analysis of each area of the in-game UI:
 
