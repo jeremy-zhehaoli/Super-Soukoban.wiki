@@ -62,4 +62,3 @@ All the music files can be found [here](https://github.com/jeremy-zhehaoli/Super
 
 ## FX
 
-[Home](https://github.com/jeremy-zhehaoli/Super-Soukoban/wiki)
