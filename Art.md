@@ -2,6 +2,9 @@
 1. Mood analysis
 2. Sprites
 3. Level art
+## Mood Analysis
+Super Soukoban's uses a simplistic art style to create an atmosphere of relaxation and offer the player a calmed environment in order to complete the various puzzles. The use of earthly tones for the pallet further enhances the calming mood the game is trying to express.
+
 
 ## Sprites
 
