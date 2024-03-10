@@ -4,17 +4,17 @@
 3. Market positioning
 4. Technical profile
 5. History of the game
-# Genre
+## Genre
 [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) for the Super Nintendo Entertainment System (SNES) is a [puzzle video game](https://en.wikipedia.org/wiki/Puzzle_video_game). 
 
 This genre originated from the video game created by Alexey Pajitnov in 1984, [Tetris](https://en.wikipedia.org/wiki/Tetris).
 
 ![jaquette-super-soukoban-nes-cover-avant-g-ezgif com-webp-to-jpg-converter](https://github.com/jeremy-zhehaoli/Super-Soukoban-Practice/assets/137325879/4c0c83ce-e4c9-43b2-b909-da3d4c6668d5)
-# Similar games
+## Similar games
 Push Push Penguin is a puzzle video game for the Game Boy Advance (GBA). Players control a penguin character who must navigate through icy mazes, pushing blocks onto designated spots to clear each level. With colorful graphics and challenging puzzles, the game offers addictive gameplay for fans of block-pushing puzzle games.
 ![maxresdefault (1)](https://github.com/jeremy-zhehaoli/Super-Soukoban/assets/137325879/ddb1b004-4d42-4dd1-909a-749477145926)
 
-# Market positioning
+## Market positioning
 The market positioning of "Super Soukoban" would likely be as a classic and challenging puzzle game for fans of the genre, particularly those who enjoy block-pushing puzzles. Its position could be as follows:
 
 1. **Nostalgic Appeal**: Positioned as a nostalgic title for fans who grew up playing the Soukoban series or similar block-pushing puzzle games.
@@ -28,9 +28,9 @@ The market positioning of "Super Soukoban" would likely be as a classic and chal
 5. **Classic Appeal**: Positioned as a classic title that has stood the test of time, appealing to both longtime fans of the series and new players looking for a retro gaming experience.
 
 Overall, "Super Soukoban" could be positioned as a timeless and challenging puzzle game that offers engaging gameplay and appeals to a wide range of players who enjoy brain-teasing challenges.
-# Technical profile
+## Technical profile
 
-# History of the game
+## History of the game
 1. **Original Creators**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) is part of the Soukoban series, which was created by Hiroyuki Imabayashi. Thinking Rabbit, a Japanese video game development studio founded by Imabayashi, developed the game.
 
 2. **Release Date**: [Super Soukoban](https://en.wikipedia.org/wiki/Sokoban) was released for the Super Nintendo Entertainment System (SNES) in Japan on November 26, 1993.
